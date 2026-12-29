@@ -39,6 +39,8 @@
 2. 双击 DMG，把 Little Hope 拖到「应用程序」，然后推出磁盘映像。升级时沿用原安装位置。
 3. 从访达的「应用程序」双击 **Little Hope**。如果窗口正常出现，安装就完成了。
 
+<p align="center"><img src="./Images/install.png" width="520" alt="把 Little Hope 拖进应用程序"></p>
+
 ### 如果 macOS 阻止打开
 
 **先看提示。** 如果提示 App 已损坏、包含恶意软件或会损害电脑，请停止安装，不要继续放行。删除这份文件并联系发送者。若只提示无法验证开发者，或 Apple 无法检查 App 是否含有恶意软件，请先关闭提示，确认来源可信、文件未经修改，再决定是否继续。
@@ -57,8 +59,6 @@
 4. **没看到按钮？** 回到「应用程序」再双击一次 Little Hope，然后立即回到上面的设置页面。若仍没有按钮，或 Mac 受学校、公司管理，请联系管理员或等待公证版。无需关闭系统安全功能。
 
 [Apple 的首次打开说明](https://support.apple.com/zh-cn/102445) · [找不到「仍要打开」时](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)
-
-<p align="center"><img src="./Images/install.png" width="520" alt="把 Little Hope 拖进应用程序"></p>
 
 关闭主窗口后，小幽灵仍留在菜单栏。完全退出请选「… → 退出 Little Hope」。
 

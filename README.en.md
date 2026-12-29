@@ -39,6 +39,8 @@ For a birthday, pick **Yearly** and **1 day before**, then set the time. Allow n
 2. Open the DMG, drag Little Hope into Applications, then eject the disk image. When upgrading, replace the app in its original folder.
 3. In Finder, open Applications and double-click **Little Hope**. If the window opens normally, you’re done.
 
+<p align="center"><img src="./Images/install.png" width="520" alt="Drag Little Hope into Applications"></p>
+
 ### If macOS blocks the app
 
 **Read the alert first.** If macOS reports damage, detected malware, or that the app will harm your computer, stop. Delete that copy and contact the sender. If the alert only says the developer cannot be verified or Apple cannot check the app for malicious software, dismiss it. Proceed only if you trust the source and can confirm the file is unchanged.
@@ -57,8 +59,6 @@ For a birthday, pick **Yearly** and **1 day before**, then set the time. Allow n
 4. **No button?** Double-click Little Hope in Applications again and return to Privacy & Security immediately. If the option is still missing or your Mac is managed by a school or employer, contact your administrator or wait for a notarized build. Leave macOS security protections enabled.
 
 [Apple’s guide to opening apps safely](https://support.apple.com/en-us/102445) · [Finding Open Anyway](https://support.apple.com/en-us/guide/mac-help/mh40616/mac)
-
-<p align="center"><img src="./Images/install.png" width="520" alt="Drag Little Hope into Applications"></p>
 
 Closing the main window leaves the ghost in the menu bar. To quit, choose **… → Quit Little Hope**.
 
