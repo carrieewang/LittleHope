@@ -35,7 +35,7 @@ For a birthday, pick **Yearly** and **1 day before**, then set the time. Allow n
 
 **Apple silicon Macs only.** The app requires macOS 13 or later. The desktop widget requires macOS 14 or later. This beta is ad hoc signed and has not been submitted for Apple notarization. macOS may block the first launch even after a successful download.
 
-1. Download `LittleHope-0.4.1-arm64-beta.dmg`. If someone sent you the DMG directly, confirm it came from them. Quit any previous version before upgrading.
+1. Download `LittleHope-0.4.1-arm64-beta.dmg`.
 2. Open the DMG, drag Little Hope into Applications, then eject the disk image. When upgrading, replace the app in its original folder.
 3. In Finder, open Applications and double-click **Little Hope**. If the window opens normally, you’re done.
 
