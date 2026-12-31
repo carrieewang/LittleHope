@@ -11,7 +11,7 @@
 
 ## Check your next countdown
 
-Hover to peek, then move away to dismiss. Click the ghost to pin the panel and click outside to close it. Use the arrows to switch events. The calendar opens the emoji month view. The clock shows the five most recent events, with **View All** for older ones.
+Hover to peek, then move away to dismiss. Click 👻 to pin the panel and click outside to close it. Use the arrows to switch events. The calendar opens the emoji month view. The clock shows the five most recent events, with **View All** for older ones.
 
 ![The menu bar countdown with the January emoji calendar open in dark mode](./Images/en/menu.png)
 
@@ -19,7 +19,7 @@ Hover to peek, then move away to dismiss. Click the ghost to pin the panel and c
 
 On macOS 14 or later, launch the app once, right-click your desktop, select **Edit Widgets**, search for Little Hope, and add **Emoji Calendar**.
 
-![January desktop widget with emoji marking a dinner, birthday, concert, ski trip, and art show](./Images/en/widget.png)
+<p align="center"><img src="./Images/en/desktop.png" width="600" alt="The desktop emoji calendar alongside the menu bar countdown to Hokkaido"></p>
 
 ## Pick a day on the calendar
 
@@ -64,6 +64,6 @@ For a birthday, pick **Yearly** and **1 day before**, then set the time. Allow n
 
 [Apple’s guide to opening apps safely](https://support.apple.com/en-us/102445) · [Finding Open Anyway](https://support.apple.com/en-us/guide/mac-help/mh40616/mac)
 
-Closing the main window leaves the ghost in the menu bar. To quit, choose **… → Quit Little Hope**.
+Closing the main window leaves 👻 in the menu bar. To quit, choose **… → Quit Little Hope**.
 
 [Changelog](./CHANGELOG.md) · [Local data and privacy](./PRIVACY.md) · [简体中文](./README.md) · [@carrieewang](https://github.com/carrieewang)

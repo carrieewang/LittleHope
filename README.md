@@ -11,7 +11,7 @@
 
 ## 在菜单栏看倒计时
 
-悬停查看，移开收起。单击小幽灵可以固定面板，点面板外即可关闭。用左右箭头切换事件，点日历图标展开 Emoji 月历。点时钟可回看最近 5 条历史记录，更多记录在「查看全部」里。
+悬停查看，移开收起。单击 👻 可以固定面板，点面板外即可关闭。用左右箭头切换事件，点日历图标展开 Emoji 月历。点时钟可回看最近 5 条历史记录，更多记录在「查看全部」里。
 
 ![深色模式下，菜单栏倒计时面板展开了 1 月的 Emoji 月历](./Images/zh/menu.png)
 
@@ -19,7 +19,7 @@
 
 macOS 14 或更高版本上，先打开一次 App，再右键点桌面 →「编辑小组件」→ 搜索 Little Hope → 添加「Emoji 月历」。
 
-![桌面月历用 Emoji 标出聚餐、生日、音乐会、滑雪和看展的日期](./Images/zh/widget.png)
+<p align="center"><img src="./Images/zh/desktop.png" width="600" alt="桌面 Emoji 月历和菜单栏里的北海道倒计时"></p>
 
 ## 在月历里选一天
 
@@ -64,6 +64,6 @@ macOS 14 或更高版本上，先打开一次 App，再右键点桌面 →「编
 
 [Apple 的首次打开说明](https://support.apple.com/zh-cn/102445) · [找不到「仍要打开」时](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)
 
-关闭主窗口后，小幽灵仍留在菜单栏。完全退出请选「… → 退出 Little Hope」。
+关闭主窗口后，👻 仍留在菜单栏。完全退出请选「… → 退出 Little Hope」。
 
 [更新记录](./CHANGELOG.md) · [本地数据与隐私](./PRIVACY.md) · [English](./README.en.md) · [@carrieewang](https://github.com/carrieewang)
