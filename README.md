@@ -2,26 +2,30 @@
 
 <p align="center"><img src="./Images/icon.png" width="96" alt="Little Hope"></p>
 <h1 align="center">Little Hope</h1>
-<p align="center">离下一场演唱会还有几天？把鼠标移到 Mac 菜单栏的小幽灵上，就知道了。</p>
+<p align="center">给每天留点小期待。</p>
 <p align="center"><a href="https://github.com/carrieewang/LittleHope/releases/download/v0.4.1-beta.1/LittleHope-0.4.1-arm64-beta.dmg"><strong>下载 DMG · 0.4.1 内测版</strong></a>　·　<a href="https://github.com/carrieewang/LittleHope/releases/tag/v0.4.1-beta.1">版本说明</a>　·　<a href="https://github.com/carrieewang/LittleHope/issues/new">反馈问题</a></p>
 
 > Apple 芯片 · macOS 13+ · 免费，无条数限制。此内测版尚未公证，首次打开可能被拦截。**[查看安装和放行步骤](#如果-macos-阻止打开)**
 
-![桌面月历用滑雪图标标出 1 月 21 日。菜单栏显示距离北海道之行还有 18 天。](./Images/zh/overview.png)
+![桌面月历用滑雪图标标出 1 月 21 日。菜单栏显示距离北海道之行还有 22 天。](./Images/zh/overview.png)
 
 ## 在菜单栏看倒计时
 
 悬停查看，移开收起。单击小幽灵可以固定面板，点面板外即可关闭。用左右箭头切换事件，点日历图标展开 Emoji 月历。点时钟可回看最近 5 条历史记录，更多记录在「查看全部」里。
 
-![左侧是 Emoji 月历，右侧是最近的历史记录](./Images/zh/menu.png)
+![深色模式下，菜单栏倒计时面板展开了 1 月的 Emoji 月历](./Images/zh/menu.png)
+
+## 添加桌面小组件
+
+macOS 14 或更高版本上，先打开一次 App，再右键点桌面 →「编辑小组件」→ 搜索 Little Hope → 添加「Emoji 月历」。
+
+![桌面月历用 Emoji 标出聚餐、生日、音乐会、滑雪和看展的日期](./Images/zh/widget.png)
 
 ## 在月历里选一天
 
 从「… → 打开 Little Hope」进入主窗口。选中日期，点右上角的 **＋**，再写下事件名称。比如把 ⛷️ 放在 1 月 21 日，桌面月历也能看到这趟旅行。
 
 ![在主窗口选择日期，查看即将到来的聚餐、生日、音乐会和旅行](./Images/zh/library.png)
-
-**添加桌面小组件**　macOS 14 或更高版本上，先打开一次 App，再右键点桌面 →「编辑小组件」→ 搜索 Little Hope → 添加「Emoji 月历」。
 
 ## 提前一天提醒我
 

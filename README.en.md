@@ -2,26 +2,30 @@
 
 <p align="center"><img src="./Images/icon.png" width="96" alt="Little Hope"></p>
 <h1 align="center">Little Hope</h1>
-<p align="center">Hover over the ghost in your Mac menu bar to see how many days are left until your next trip, birthday, or concert.</p>
+<p align="center">Something to look forward to.</p>
 <p align="center"><a href="https://github.com/carrieewang/LittleHope/releases/download/v0.4.1-beta.1/LittleHope-0.4.1-arm64-beta.dmg"><strong>Download DMG · 0.4.1 beta</strong></a>　·　<a href="https://github.com/carrieewang/LittleHope/releases/tag/v0.4.1-beta.1">Release notes</a>　·　<a href="https://github.com/carrieewang/LittleHope/issues/new">Feedback</a></p>
 
 > Apple silicon · macOS 13+ · Free, unlimited countdowns. This beta is not notarized. **[What to do if macOS blocks it](#if-macos-blocks-the-app)**
 
-![The desktop widget marks January 21 with a skier. The menu bar shows 18 days until Hokkaido.](./Images/en/overview.png)
+![The desktop widget marks January 21 with a skier. The menu bar shows 22 days until Hokkaido.](./Images/en/overview.png)
 
 ## Check your next countdown
 
 Hover to peek, then move away to dismiss. Click the ghost to pin the panel and click outside to close it. Use the arrows to switch events. The calendar opens the emoji month view. The clock shows the five most recent events, with **View All** for older ones.
 
-![The emoji calendar and recent history in dark mode](./Images/en/menu.png)
+![The menu bar countdown with the January emoji calendar open in dark mode](./Images/en/menu.png)
+
+## Add the desktop widget
+
+On macOS 14 or later, launch the app once, right-click your desktop, select **Edit Widgets**, search for Little Hope, and add **Emoji Calendar**.
+
+![January desktop widget with emoji marking a dinner, birthday, concert, ski trip, and art show](./Images/en/widget.png)
 
 ## Pick a day on the calendar
 
 Choose **… → Open Little Hope**, select a date, click **＋**, and name your event. Add ⛷️ to January 21 and the ski trip appears on your desktop calendar too.
 
 ![January calendar with upcoming dinners, birthdays, concerts, and trips](./Images/en/library.png)
-
-**Add the desktop widget.** On macOS 14 or later, launch the app once, right-click your desktop, select **Edit Widgets**, search for Little Hope, and add **Emoji Calendar**.
 
 ## Get a reminder the day before
 
